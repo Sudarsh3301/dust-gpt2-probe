@@ -16,7 +16,7 @@ def ci(d):  # [point, lo, hi]
 
 bench, p2, night = load('bench.json'), load('probe2.json'), load('night/summary.json')
 
-print(f"Port check: our loss {bench['port_loss_ours']:.6f}, Hugging Face {bench['port_loss_hf']:.6f}, "
+print(f"Port check: port loss {bench['port_loss_ours']:.6f}, Hugging Face {bench['port_loss_hf']:.6f}, "
       f"difference {abs(bench['port_loss_ours'] - bench['port_loss_hf']):.1e}\n")
 
 print(f"### Line search along each direction (one batch of {p2['tokens']:,} tokens; Dust uses {p2['dust_draws']} draws)\n")

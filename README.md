@@ -19,7 +19,7 @@ The **same-token gradient** is backprop where each token's loss reaches only tha
 
 All tables below are printed by `make_tables.py` from the JSON files in `results/`.
 
-Port check: our loss 2.827711, Hugging Face 2.827712, difference 7.2e-07
+Port check: port loss 2.827711, Hugging Face 2.827712, difference 7.2e-07
 
 ### Line search along each direction (one batch of 16,384 tokens; Dust uses 1152 draws)
 
