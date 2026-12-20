@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img alt="Notebook entry: can Dust find what backprop misses? In-sample loss drop: same-token 0.133, backprop 0.061, random and the Dust port about 0. Dust behaves like a random direction." src="assets/readme/hero-light.svg" width="100%">
+</picture>
+
 # dust-gpt2-probe
 
 A small probe of one argument for [Dust](https://qlabs.sh/research/dust), a method that trains transformers without backpropagation: that zeroth-order search can find descent directions which backprop misses.
